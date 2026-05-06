@@ -44,4 +44,10 @@ public class Doctor {
     private Integer slotDuration; // 10, 15, or 30 (minutes)
 
     private Integer manualSlotLimit; // For Option 2 in your requirement
+
+    @NotNull
+    private LocalTime lunchStartTime; // e.g., 13:00
+
+    @NotNull
+    private LocalTime lunchEndTime;   // e.g., 14:00
 }
